@@ -1,13 +1,20 @@
-function ProductCard({ product, addToCart }) {
+
+import "./ProductCard.css";
+
+function ProductCard(props) {
   return (
     <div className="product-card">
-      <h2>{product.name}</h2>
-      <h3>Price: ₹{product.price}</h3>
-      <p>Category: {product.category}</p>
 
-      <button onClick={() => addToCart(product)}>
+      <h2>{props.name}</h2>
+
+      <h3>Price: ₹{props.price}</h3>
+
+      <p>Category: {props.category}</p>
+
+      <button onClick={props.onAdd}>
         Add to Cart
       </button>
+
     </div>
   );
 }
